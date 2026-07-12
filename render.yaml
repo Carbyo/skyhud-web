@@ -1,0 +1,15 @@
+# Render Blueprint — SkyHUD static site
+# https://render.com/docs/blueprint-spec
+
+services:
+  - type: web
+    name: skyhud-web
+    runtime: static
+    repo: https://github.com/Carbyo/skyhud-web
+    branch: main
+    buildCommand: 'echo "Static site — no build step"'
+    staticPublishPath: .
+    pullRequestPreviewsEnabled: true
+    domains:
+      - skyhud.io
+      - www.skyhud.io
